@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/virtbase/virtbase-bookkeeping/compare/v0.8.0...v0.8.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update monero-wallet-rpc to v0.18.5.5 ([#18](https://github.com/virtbase/virtbase-bookkeeping/issues/18)) ([a883d3e](https://github.com/virtbase/virtbase-bookkeeping/commit/a883d3e1fe317d0870349dedc4f35876ec10d4b4))
+
 ## [0.8.0](https://github.com/virtbase/virtbase-bookkeeping/compare/v0.7.0...v0.8.0) (2026-11-07)
 
 
