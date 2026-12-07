@@ -9,7 +9,7 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 
-export const MONERO_VERSION = "0.18.5.4";
+export const MONERO_VERSION = "0.18.5.5";
 export const WALLET_RPC_ASSET = "monero-wallet-rpc.asset";
 
 export interface MoneroPlatform {
@@ -22,23 +22,23 @@ export const MONERO_PLATFORMS: Record<string, MoneroPlatform> = {
   "linux-x64": {
     archive: "monero-linux-x64",
     archiveSha256:
-      "ba2928962c101b609434bf8c1b43ad59ebe96c5525977284ca599d8bf0f02d10",
+      "143522112e46ff2a878e96986302da732fa51a34411e4a3a75e75c3775f82978",
     walletRpcSha256:
-      "06f36de37bda72ff377c11700ba622fef435d27510c883e9c83a27ba3c46ba1f",
+      "ddc1d838d21dbcfce1a6c8f5a8c496f7d83544df27fddd424079972d5468a429",
   },
   "linux-arm64": {
     archive: "monero-linux-armv8",
     archiveSha256:
-      "d20d71e6522b41eb8e549c3425f7f4622c9c9a448fc7147525393fd0a6b59703",
+      "c306baca2b9d7aba723ce8091f88439cb521000b7c330704fff48cacb91da47b",
     walletRpcSha256:
-      "4bb812f203389245a5e3f58fc14e128ee8f7cd3781567b13ad8f4e48b00fd890",
+      "10d9e168e1077eba12ec5fa1457dfc7df6b752a715c467092b26f89ee8b4d966",
   },
   "darwin-arm64": {
     archive: "monero-mac-armv8",
     archiveSha256:
-      "d457de7c8a1ad42e3232fdea6d9f9003be9652143fb8f719c1fc906aa6b4917b",
+      "4a485d50ffe30bcf1db92e841c554b00ef2a1eec5b134eacec5281aff00bf16c",
     walletRpcSha256:
-      "1db145642a0eaafeb3a502f9a09cbb8bfef85f443587193c613bba00a9105fba",
+      "de9d80fac91f1a16f819e5fc9dcd042480b3a20a934aca498b21027f0c2d9197",
   },
 };
 
