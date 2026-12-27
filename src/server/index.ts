@@ -1,6 +1,6 @@
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
-import { websocket } from "hono/bun";
+import { websocket } from "@hono/bun";
 import { version } from "../../package.json";
 import { createApp } from "./app.ts";
 import { BackupService } from "./backup.ts";
