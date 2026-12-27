@@ -3,8 +3,7 @@ import type { AuditEventDto } from "@shared/types.ts";
 import { isoDay } from "@/lib/format";
 
 export type AuditTarget =
-  | { type: "export"; id: number }
-  | { type: "transaction"; id: string };
+  { type: "export"; id: number } | { type: "transaction"; id: string };
 
 export interface AuditFilter {
   search: string;

@@ -10,11 +10,7 @@ import type {
 import { isoDay } from "@/lib/format";
 
 export type RangePreset =
-  | "since-export"
-  | "week"
-  | "last-month"
-  | "year"
-  | "all";
+  "since-export" | "week" | "last-month" | "year" | "all";
 export type Direction = "in" | "out";
 
 export const RANGE_LABELS: Record<RangePreset, string> = {

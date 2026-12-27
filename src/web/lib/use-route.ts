@@ -1,11 +1,7 @@
 import { useEffect, useState } from "react";
 
 export type Route =
-  | "transaktionen"
-  | "statistiken"
-  | "exporte"
-  | "audit-log"
-  | "einstellungen";
+  "transaktionen" | "statistiken" | "exporte" | "audit-log" | "einstellungen";
 
 function current(): Route {
   const hash = window.location.hash.replace("#/", "");
